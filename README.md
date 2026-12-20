@@ -50,6 +50,7 @@
 | **[SaneBox](https://www.sanebox.com/)** | 📥 Intelligent email filter that removes noise and sends follow-up reminders. | **14-day free trial**. Paid from ~$7/mo. | $6.9M Valuation |
 | **[Shortwave](https://www.shortwave.com/)** | ⚡ AI email client for Gmail focused on automated drafting and scheduling. | **Free tier** for personal use. | $5.6M Valuation |
 | **[Taskade AI](https://taskade.com/)** | 🤖 Unified AI workspace with automated email and messaging agents. | **Free tier** available. Paid from ~$4/mo. | $1.6M Revenue |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | - |
 
 ### 🛠️ Advanced & Specialized Platforms
 **Other notable mentions**: Gmail + Gemini integrations and custom enterprise solutions.
